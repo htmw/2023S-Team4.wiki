@@ -1,2 +1,2 @@
-Welcome to the 2023S-Team4 wiki
+SARS covid 2 detection through AI- pace university capestone project
 
