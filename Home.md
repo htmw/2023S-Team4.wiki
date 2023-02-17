@@ -60,7 +60,7 @@ For icons please refer -
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() 
+[Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf) 
 
  <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
 
