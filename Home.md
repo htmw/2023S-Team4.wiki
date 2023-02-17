@@ -1,6 +1,6 @@
 #  Sars covid-19 detection through AI - Pace University Capstone Project
 
-*
+
 
 #  Project Description
 
@@ -28,13 +28,8 @@ venkatesh
 
 
 
-## Project Design
 
 
-
-An overview of how you are going to implement this project goes here
-
-*
 
 ### Languages and Tools
 
