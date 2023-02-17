@@ -14,7 +14,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 ![](https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg) Hanith Atluri(HA71689@pace.edu)
 ![](https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/InShot_20221111_183124841.jpg) Reshma gonnu(rg85745n@pace.edu)
-![](https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/IMG_20230211_183513_541.jpg        Alehkya Boddu (ab81963n@pace.edu)
+![](https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/IMG_20230211_183513_541.jpg)Alehkya Boddu (ab81963n@pace.edu)
 
 
 
