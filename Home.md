@@ -12,9 +12,9 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
  # TEAM MEMBERS
 
-<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg" width="300" height="400" />        <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/InShot_20221111_183124841.jpg" width="300" height="400" />
+<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg" width="300" height="400" />
+Hanith Atluri (Ha71689n@pace.edu) 
 
- Hanith Atluri (Ha71689n@pace.edu)       Gonu.Reshma Reddy ( rg95745n@pace.edu)
 
 
 
@@ -48,3 +48,5 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 
 
+
+***
