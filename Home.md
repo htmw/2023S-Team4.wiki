@@ -12,19 +12,8 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
  # TEAM MEMBERS
 
+![](https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg) Hanith Atluri(HA71689@pace.edu)
 
-![alekhya](https://user-images.githubusercontent.com/124304110/219265985-345ecefa-02b1-40f2-9fec-5918c92a40c6.jpg) 
-alekhya
-![anusha](https://user-images.githubusercontent.com/124304110/219265990-4e762087-a8e7-487b-a032-8c01990c7edb.jpg) 
-anusha
-![hanith](https://user-images.githubusercontent.com/124304110/219265998-30399182-1d0a-4274-a0cf-9404f9f67758.jpg) 
-hanith
-![reshma](https://user-images.githubusercontent.com/124304110/219266022-bfc6bf95-5562-4021-818f-a585f7626960.jpg) 
-reshma
-![vamshi](https://user-images.githubusercontent.com/124304110/219266027-b9c28b3e-e843-4994-ab47-4a35945d937f.jpg) 
-vamshi
-![Safeimagekit-resized-img](https://user-images.githubusercontent.com/124304110/219266637-0991ca87-b016-4e30-93db-c37effbd153c.png) 
-venkatesh
 
 
 
