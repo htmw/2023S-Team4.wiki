@@ -50,7 +50,7 @@ For icons please refer -
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U) 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/cs%20619%20sars%20presentation%20final%20(100)-compressed.pptx)
 <br />1b. <a id="https://github.com/htmw/2023S-Team4/commit/7507552fdb4895c8baa1723267f1967ef9bfcc26" href="">Download Deliverable 1 Presentation Slides as PowerPoint  </a> 
 
 
