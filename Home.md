@@ -40,9 +40,6 @@ An overview of how you are going to implement this project goes here
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
 
-For icons please refer - 
- 
-*
 
 
 ## CS691 - spring 2023 Deliverables
