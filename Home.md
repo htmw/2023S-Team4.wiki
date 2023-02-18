@@ -66,6 +66,13 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 [Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf) 
 
 
+## ADDITIONAL PROJECT ARTIFACTS
+
+### PRODUCT PERSONAS
+
+1. [PERSONAS_1](https://github.com/htmw/2023S-Team4/blob/main/documents/personas/persona_1.png
+1. [PERSONAS_2](https://github.com/htmw/2023S-Team4/blob/main/documents/personas/Personas_2.png)
+1. [PERSONAS_3](https://github.com/htmw/2023S-Team4/blob/main/documents/personas/pesonas_3.png)
 
 
 
