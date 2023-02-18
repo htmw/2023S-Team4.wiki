@@ -12,10 +12,16 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
  # TEAM MEMBERS
 
+***
+
+
 | <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg" width="400" height="500"/>  | <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/IMG_20230211_183513_541.jpg" width="400" height="600"/>  |
 | ---      | ---       |
 | <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/vamsi.jpeg" width="600" height="600"/>|<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/anusha.jpeg" width="600" height="600"/>||
-| <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/InShot_20221111_183124841.jpg" width="400" height="500"/>  |  Venkatesh Kaniganti (vk91272n@pace.edu)     |
+| <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/InShot_20221111_183124841.jpg" width="400" height="500"/>  | <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/venkatesh_group_04.jpeg" width="400" height="500"/> |
+
+***
+
 
 
 
