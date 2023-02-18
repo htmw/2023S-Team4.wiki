@@ -1,6 +1,8 @@
 # Mission:Possible
 
-<img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/LOGO.jpeg" width="500" height="500"/> 
+<p align="center">
+ <img width="350" height="350" src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/LOGO.jpeg">
+ </p>
 
 
 
@@ -23,12 +25,28 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
  # TEAM MEMBERS
 
 ***
+<table align="center" role="table">
+  <tbody>
+<tr>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg" height="300" width="225"><br>Hanith Atluri - Tester <br>(<a href="mailto:(Ha71689n@pace.edu)">Ha71689n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/IMG_20230211_183513_541.jpg" height="300" width="225"><br>Alekhya Boddu - Faciliator<br>(<a href="mailto:[mn64635n@pace.edu](mailto:mn64635n@pace.edu)">ab81963n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/venkatesh_group_04.jpeg" height="300" width="225"><br>Venkatesh Kaniganti  - <br>Quality Analyst<br>(<a href="mailto:[hk97281n@pace.edu](mailto:hk97281n@pace.edu)">vk91272n@pace.edu</a>)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/anusha.jpeg" height="300" width="225"><br>Anusha Nunna- Developer<br>(<a href="mailto:[it49412n@pace.edu](mailto:it49412n@pace.edu)">an21822n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/vamsi.jpeg" height="300" width="225"><br> Vamshi krishna Aavula - Product Manager <br>(<a href="mailto:[nr66642n@pace.edu](mailto:nr66642n@pace.edu)">va40414n@pace.edu</a>)</td>
+<td align="center" valign="center">
+<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/InShot_20221111_183124841.jpg" height="300" width="225"><br> Gonu.Reshma Reddy - Developer <br>(<a href="mailto:[nr66642n@pace.edu](mailto:nr66642n@pace.edu)">rg95745n@pace.edu</a>)</td>
+  </tr>
 
+</tbody>
+</table>
 
-|* <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg" width="400" height="500"/> | <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/IMG_20230211_183513_541.jpg" width="300" height="400"/>  |
-| ---      | ---       |
-| <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/vamsi.jpeg" width="600" height="600"/>|<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/anusha.jpeg" width="300" height="400"/>||
-| <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/InShot_20221111_183124841.jpg" width="300" height="400"/>  | <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/venkatesh_group_04.jpeg" width="400" height="500"/> |
 
 ***
 
