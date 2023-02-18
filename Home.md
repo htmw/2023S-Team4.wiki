@@ -91,8 +91,8 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf)
-[Team Working Agreement as word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4.pdf)
+[Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf)  <br/>
+[Team Working Agreement as word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
 
 
 ## ADDITIONAL PROJECT ARTIFACTS
