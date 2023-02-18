@@ -57,7 +57,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 
 
-### Sprint Burndown Charts and Completed Tasks
+### Sprint  Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
 
