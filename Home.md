@@ -44,7 +44,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 ### Languages and Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/Python.png" width="100" height="100"/><img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/gitihub.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/html.png" width="300" height="200"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/slack_group_04.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/visual%20studio_group_04.png" width="100" height="100"/> 
 
 
 
