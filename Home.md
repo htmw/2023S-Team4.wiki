@@ -89,7 +89,7 @@ Sprint_02.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U)
 ### Sprint  Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
-1. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
+1. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/Sprint_02%20burntdown%20chart.pdf)
 
 ### Team Working Agreement
 
