@@ -114,6 +114,8 @@ Sprint_02.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U)
 * **SPRINT_04**
 * **SPRINT_05**
 
+<a id="user-content-raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download User Stories as Excel Workbook</a> | <a href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.pdf">View User Stories Spreadsheet as PDF</a>
 
 
 ***
+
