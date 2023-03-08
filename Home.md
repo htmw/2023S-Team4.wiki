@@ -80,14 +80,16 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U) 
+Sprint_01.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/ppt_sprint_1/Group_4.pptx)
 
-
+Sprint_02.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U) 
+<br />1a. [Prototype](https://www.figma.com/file/ECXXukMYb0jQHfN8khCQMW/Untitled?node-id=7%3A1008&t=u8GEOIu0sF19wiC9-1)(NOTE:- use top most play option to run the prototype)
 
 ### Sprint  Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
+1. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
 
 ### Team Working Agreement
 
