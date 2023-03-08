@@ -80,11 +80,16 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 
 ### Presentations (Sprint Reviews)
-Sprint_01.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U) 
+SPRINT_01
+<blockquote> <p>JAN 26TH, 2022 - FEB 15TH, 2023</p> </blockquote>
+ 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/ppt_sprint_1/Group_4.pptx)
+ | 1b.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U) <br />
 
-Sprint_02.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U) 
-<br />1a. [Prototype](https://www.figma.com/file/ECXXukMYb0jQHfN8khCQMW/Untitled?node-id=7%3A1008&t=u8GEOIu0sF19wiC9-1)(NOTE:- use top most play option to run the prototype)
+**SPRINT_02**
+<blockquote> <p>FEB 26TH, 2022 - MARCH 8TH, 2023</p> </blockquote>
+
+1a. [Prototype](https://www.figma.com/file/ECXXukMYb0jQHfN8khCQMW/Untitled?node-id=7%3A1008&t=u8GEOIu0sF19wiC9-1)(NOTE:- use top most play option to run the prototype)
 
 ### Sprint  Completed Tasks
 
@@ -109,12 +114,7 @@ Sprint_02.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U)
 
 
 ## 
-* **SPRINT_02**
 
-1. <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/test%20cases.pdf">View Test cases as PDF</a>
-* **SPRINT_03**
-* **SPRINT_04**
-* **SPRINT_05**
 
 <a id="user-content-raw-url" href="=">Download User Stories as Excel Workbook</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/User%20stories_04.pdf">View User Stories Spreadsheet as PDF</a>
 
