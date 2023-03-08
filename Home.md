@@ -96,6 +96,11 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
 1. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint02-04.pdf)
 
+### Retrospectives
+
+1. [Sprint 1 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/retrospective%20sprint-01.pdf)
+1. [Sprint 2 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/retropective_02.pdf)
+
 # Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf) | [Team Working Agreement as word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
