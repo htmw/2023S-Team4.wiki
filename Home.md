@@ -110,6 +110,8 @@ Sprint_02.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U)
 
 ## 
 * **SPRINT_02**
+
+1. <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/test%20cases.pdf">View Test cases as PDF</a>
 * **SPRINT_03**
 * **SPRINT_04**
 * **SPRINT_05**
