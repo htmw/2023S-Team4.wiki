@@ -99,7 +99,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 ### PRODUCT PERSONAS
 
-1. [PERSONAS_1](https://github.com/htmw/2023S-Team4/blob/main/documents/personas/persona_1.png)
+1. [PERSONAS_1](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_01.pdf)
 1. [PERSONAS_2](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_02.pdf)
 1. [PERSONAS_3](https://github.com/htmw/2023S-Team4/blob/main/documents/personas/pesonas_3.png)
 
