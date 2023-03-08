@@ -89,8 +89,12 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 **SPRINT_02**
 <blockquote> <p>FEB 26TH, 2022 - MARCH 8TH, 2023</p> </blockquote>
 
- * >  [Prototype](https://www.figma.com/file/ECXXukMYb0jQHfN8khCQMW/Untitled?node-id=7%3A1008&t=u8GEOIu0sF19wiC9-1)(NOTE:- use top most play option to run the prototype)
- * > [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/Presentation_02(team)4) | [download Deliverable 2 Presentation Slides as ppt](https://github.com/htmw/2023S-Team4/blob/main/presentations/Presentation_02(team)4)
+ [Prototype](https://www.figma.com/file/ECXXukMYb0jQHfN8khCQMW/Untitled?node-id=7%3A1008&t=u8GEOIu0sF19wiC9-1)(NOTE:- use top most play option to run the prototype)
+
+[View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/Presentation_02(team)4).pdf)
+[Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/tree/main/presentations)
+
+
 
 ### Sprint  Completed Tasks
 
