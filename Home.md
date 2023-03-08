@@ -130,5 +130,12 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 <a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/user%20stories%20(1).xlsx">Download User Stories & Acceptance Criteria as Excel Workbook</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/User%20stories_(team%2004).pdf">View User Stories & Acceptance Criteria as PDF</a>
 
 
+## Test cases
+
+
+<a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team4/blob/main/documents/Test%20cases.pdf"> View test cases as pdf</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/User%20stories_(team%2004).pdf">View User Stories & Acceptance Criteria as PDF</a>
+
+
+
 ***
 
