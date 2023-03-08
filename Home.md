@@ -116,7 +116,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 ## Architecture Diagram
 
-<a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/user%20stories%20(1).xlsx">[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Team2/blob/main/Documents/ConceptualArchitectureDiagram.pdf)</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/User%20stories_(team%2004).pdf">Sequence diagram </a>
+<a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/user%20stories%20(1).xlsx">[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/conceptual%20ad.pdf)</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Algorithm(team04).pdf">Algorithm diagram </a> |<a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Algorithm(team04).pdf"> Sequence diagram </a>
 
 
 ## User Stories & Acceptance Criteria
