@@ -96,10 +96,9 @@ SPRINT_01
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
 1. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint02-04.pdf)
 
-### Team Working Agreement
+# Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf)  <br/>
-[Team Working Agreement as word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
+[Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf) | [Team Working Agreement as word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
 
 
 ## ADDITIONAL PROJECT ARTIFACTS
