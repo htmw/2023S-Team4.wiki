@@ -138,7 +138,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 ## Test cases
 
 
-<a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team4/blob/main/documents/Test%20cases.pdf"> View test cases as pdf</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/User%20stories_(team%2004).pdf">View User Stories & Acceptance Criteria as PDF</a>
+<a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team4/blob/main/documents/Test%20cases.pdf"> View Test Cases As PDF</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/testcases.xlsx">Download Test Cases As Excel</a>
 
 
 
