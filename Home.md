@@ -92,7 +92,8 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
  1. > [MVP Prototype on Figma](https://www.figma.com/file/ECXXukMYb0jQHfN8khCQMW/Untitled?node-id=7%3A1008&t=u8GEOIu0sF19wiC9-1) (NOTE:- use top most play option to run the prototype)| [To Download MVP prototype](https://github.com/htmw/2023S-Team4/blob/main/mvp.fig)
 1. > [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/Presentation_02.pdf) | 
  [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/Presentation_02.pptx)
-
+1. > [View Deliverable 2 Presentation Video ](https://youtu.be/DhzwIfeCgFA) | 
+ [Download Deliverable 2 Presentation MP4 ](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1533305845%20(1)%20(1).mp4)
 
 
 
