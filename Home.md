@@ -95,7 +95,10 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 1. > [View Deliverable 2 Presentation Video ](https://youtu.be/DhzwIfeCgFA) | 
  [Download Deliverable 2 Presentation MP4 ](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1533305845%20(1)%20(1).mp4)
 
-
+**SPRINT_03**
+<blockquote> <p>MARCH 8TH, 2023 - APRIL 12TH, 2023</p> </blockquote>
+3a. [View Deliverable 1 Presentation Slides as PDF]
+| 3b.[Watch Deliverable 1 Presentation Video]
 
 ### Sprint  Completed Tasks
 
