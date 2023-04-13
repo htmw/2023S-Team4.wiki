@@ -98,8 +98,8 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 **SPRINT_03**
 <blockquote> <p>MARCH 8TH, 2023 - APRIL 12TH, 2023</p> </blockquote>
 
-3a. > [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/Team%204%20-%20MissionPossible%20Deliverable%203%20final%20(1).pptx)  
-3b.[Watch Deliverable 1 Presentation Video](https://youtu.be/Gsbg57vGhNo)
+3a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/Team%204%20-%20MissionPossible%20Deliverable%203%20final%20(1).pptx)  
+3b. [Watch Deliverable 1 Presentation Video](https://youtu.be/Gsbg57vGhNo)
 
 ### Sprint  Completed Tasks
 
