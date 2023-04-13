@@ -98,7 +98,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 **SPRINT_03**
 <blockquote> <p>MARCH 8TH, 2023 - APRIL 12TH, 2023</p> </blockquote>
 3a. [View Deliverable 1 Presentation Slides as PDF]
-| 3b.[Watch Deliverable 1 Presentation Video]
+3b.[Watch Deliverable 1 Presentation Video]
 
 ### Sprint  Completed Tasks
 
