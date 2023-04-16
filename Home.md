@@ -105,7 +105,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 1. > [View Technical Paper as PDF ](https://github.com/htmw/2023S-Team4/blob/main/documents/ieee/SARS%20COVID-19_Detection_Through%20AI.pdf) | 
  [Download Technical Paper as Word Document](https://github.com/htmw/2023S-Team4/blob/main/documents/ieee/SARS%20COVID-19_Detection_Through%20AI.docx)
 1. > [View Source code](https://github.com/htmw/2023S-Team4/blob/main/team4.zip) | 
- [To view qorking of code](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1832561650.mp4)
+ [To view Working of code](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1832561650.mp4)
 
 ### Sprint  Completed Tasks
 
