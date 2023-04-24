@@ -104,7 +104,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
  [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/Team%204%20-%20MissionPossible%20Deliverable%203%20.pptx)
 1. > [View Deliverable 3 Presentation Video ](https://youtu.be/Gsbg57vGhNo) | 
  [Download Deliverable 3 Presentation MP4 ](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1208249633%20(1).mp4)
-1. > [View Technical Paper as PDF ](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE%20Techincal%20paper.pdf) | 
+1. > [View Technical Paper as PDF ](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE.pdf) | 
  [Download Technical Paper as Word Document](https://github.com/htmw/2023S-Team4/blob/main/documents/ieee/SARS%20COVID-19_Detection_Through%20AI.docx)
 1. > [View Source code](https://github.com/htmw/2023S-Team4/blob/main/documents/hanith%20covid.ipynb) | 
  [To view Working of code](https://youtu.be/wUHowpfNAt0)|[To download the video](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1828719076.mp4)
