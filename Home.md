@@ -110,7 +110,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
  [To view Working of code](https://youtu.be/wUHowpfNAt0)|[To download the video](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1828719076.mp4)
 
 **SPRINT_04**
-<blockquote> <p>MARCH 8TH, 2023 - MAY 03RD, 2023</p> </blockquote>
+<blockquote> <p>APRIL 12TH, 2023 - MAY 03RD, 2023</p> </blockquote>
 
 1. > [View Deliverable 4 Presentation Slides as PDF]() | 
  [Download Deliverable 4 Presentation Slides as PowerPoint]()
