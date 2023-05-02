@@ -10,7 +10,7 @@
 
 ***
 
-#  Sars covid-19 detection through AI - Pace University Capstone Project
+#  SARS covid-19 detection through AI - Pace University Capstone Project
 
 
 
