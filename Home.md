@@ -118,6 +118,8 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
  [Download Deliverable 4 Presentation MP4 ]()
 1. > [View Source code]() | 
  [To view Working of code]()|[To download the video]()
+1. > [API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) | 
+ [To API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
 
 ### Sprint  Completed Tasks
 
