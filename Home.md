@@ -120,6 +120,8 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
  [To view Working of code](https://youtu.be/g2etSazTT9E)|[To download the video](https://github.com/htmw/2023S-Team4/blob/main/documents/04.mov)
 1. > [API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) | 
  [To API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
+1. > [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) | 
+ [Deployment manual as Word]()
 
 ### Sprint  Completed Tasks
 
