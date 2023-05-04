@@ -151,7 +151,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
 1. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint02-04.pdf)
 1. [Sprint 3 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint%203.jpeg)
-1. [Sprint 4 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/retrospective/sprint%204%20completed%20taks.pdf)
+1. [Sprint 4 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/complted%20taks.pdf)
 ### Retrospectives
 
 1. [Sprint 1 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/retrospective%20sprint-01.pdf)
