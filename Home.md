@@ -151,11 +151,13 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
 1. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint02-04.pdf)
 1. [Sprint 3 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint%203.jpeg)
+1. [Sprint 4 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/retrospective/sprint%204%20completed%20taks.pdf)
 ### Retrospectives
 
 1. [Sprint 1 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/retrospective%20sprint-01.pdf)
 1. [Sprint 2 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/retropective_02.pdf)
 1. [Sprint 3 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/documents/retrospective%203.pptx)
+1. [Sprint 4 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/reprospective%204.pdf)
 # Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf) | [Team Working Agreement as word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
@@ -176,7 +178,13 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 ## Architecture Diagram
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/conceptual%20ad.pdf)</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Algorithm(team04).pdf">Algorithm diagram </a> |<a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/flow%20chart%20diagram.pdf"> Flow chart </a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Sequence%20diagram.pdf"> Sequence diagram </a>
+[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/conceptual%20ad.pdf)</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Algorithm(team04).pdf">Algorithm diagram </a> |<a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/flow%20chart%20diagram.pdf"> Flow chart </a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Sequence%20diagram.pdf"> Sequence diagram </a> | <a
+href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/CNN.pdf">CNN-Model</a> |<a
+href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/app%20screenshot.pdf">APP Screenshots</a> | <a
+href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/system%20architecture.pdf">System architecture </a> | <a
+href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Algorithm.pdf"> Algorithm </a> | <a
+href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/statistics.pdf"> Model Statistics </a>
+
 
 
 ## User Stories & Acceptance Criteria
