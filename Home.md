@@ -74,6 +74,29 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/Python.png" width="100" height="100"/><img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/gitihub.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/html.png" width="300" height="200"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/slack_group_04.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/visual%20studio_group_04.png" width="100" height="100"/> 
 
+### Project Demo
+* [To view Working of MVP ](https://youtu.be/wUHowpfNAt0)|[To download the video(MVP)](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1828719076.mp4)
+
+* [To view Deployment of MVP](https://youtu.be/g2etSazTT9E)|[To download the video](https://github.com/htmw/2023S-Team4/blob/main/documents/04.mov)
+
+
+
+
+### Application manual
+
+* [API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) |  [API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
+
+ * [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) | [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
+
+ * [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) |  [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
+
+* [View Technical Paper as PDF ](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE.pdf) | 
+ [Download Technical Paper as Word Document](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE-word.docx)
+
+
+
+
+
 
 
 ## CS691 - spring 2023 Deliverables
@@ -119,7 +142,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 1. > [Source code](https://github.com/htmw/2023S-Team4/tree/main/hanith%20covid) | 
  [To view Working of code](https://youtu.be/g2etSazTT9E)|[To download the video](https://github.com/htmw/2023S-Team4/blob/main/documents/04.mov)
 1. > [API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) | 
- [To API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
+ [API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
 1. > [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) | 
  [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
 
