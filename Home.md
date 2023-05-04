@@ -106,8 +106,8 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 **SPRINT_01**
 <blockquote> <p>JAN 26TH, 2022 - FEB 15TH, 2023</p> </blockquote>
  
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/ppt_sprint_1/Group_4.pptx)
- | 1b.[Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U) <br />
+*  [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/ppt_sprint_1/Group_4.pptx)
+*  [Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U)
 
 **SPRINT_02**
 <blockquote> <p>FEB 26TH, 2022 - MARCH 8TH, 2023</p> </blockquote>
