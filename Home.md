@@ -112,7 +112,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 **SPRINT_04**
 <blockquote> <p>APRIL 12TH, 2023 - MAY 03RD, 2023</p> </blockquote>
 
-1. > [View Deliverable 4 Presentation Slides as PDF]() | 
+1. > [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/TEAM_04%20pdf.pdf) | 
  [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/TEAM_04-compressed.pptx)
 1. > [View Deliverable 4 Presentation Video ](https://youtu.be/UVWQXPitr08) | 
  [Download Deliverable 4 Presentation MP4 ](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1622851872%20(1)%20(1).mp4)
