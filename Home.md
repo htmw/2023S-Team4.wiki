@@ -1,204 +1,158 @@
-# Mission:Possible
+# Mission: Possible
 
 <p align="center">
- <img width="350" height="350" src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/LOGO.jpeg">
- </p>
+  <img width="350" height="350" src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/LOGO.jpeg">
+</p>
 
+---
 
+# SARS COVID-19 Detection through AI - Pace University Capstone Project
 
+## Project Description
 
+Identifying Coronavirus early may assist in conceiving a fitting treatment with arranging and illness control choices. In this review, we show how machine learning from profound learning models can be utilized to perform Coronavirus discovery utilizing pictures from three most commonly utilized clinical imaging modes X-Ray, Ultrasound, and CT scan. The aim is to provide over-focused clinical experts a second set of eyes through wise profound learning picture classification models.
 
-***
+## TEAM MEMBERS
 
-#  SARS covid-19 detection through AI - Pace University Capstone Project
-
-
-
-#  Project Description
-
-
-
-
-Identifying Coronavirus early may assist in conceiving a fitting treatment with arranging and illness control choices. In this review, we show how move gaining from profound learning models can be utilized to perform Coronavirus discovery utilizing pictures from three most usually utilized clinical imaging modes X-Beam, Ultrasound, and CT filter. The point is to give over-focused clinical experts a second sets of eyes through wise profound learning picture characterization models.
-
-
- # TEAM MEMBERS
-
-***
 <table align="center" role="table">
   <tbody>
-<tr>
-    <td align="center" valign="center">
-<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg" height="300" width="225"><br>Hanith Atluri - Tester <br>(<a href="mailto:(Ha71689n@pace.edu)">Ha71689n@pace.edu</a>)</td>
-    <td align="center" valign="center">
-<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/IMG_20230211_183513_541.jpg" height="300" width="225"><br>Alekhya Boddu - Faciliator<br>(<a href="mailto:[mn64635n@pace.edu](mailto:mn64635n@pace.edu)">ab81963n@pace.edu</a>)</td>
-    <td align="center" valign="center">
-<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/venkatesh_group_04.jpeg" height="300" width="225"><br>Venkatesh Kaniganti  - <br>Quality Analyst<br>(<a href="mailto:[hk97281n@pace.edu](mailto:hk97281n@pace.edu)">vk91272n@pace.edu</a>)</td>
-  </tr>
-  <tr>
-    <td align="center" valign="center">
-<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/anusha.jpeg" height="300" width="225"><br>Anusha Nunna- Developer<br>(<a href="mailto:[it49412n@pace.edu](mailto:it49412n@pace.edu)">an21822n@pace.edu</a>)</td>
-    <td align="center" valign="center">
-<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/vamsi.jpeg" height="300" width="225"><br> Vamshi krishna Aavula - Product Manager <br>(<a href="mailto:[nr66642n@pace.edu](mailto:nr66642n@pace.edu)">va40414n@pace.edu</a>)</td>
-<td align="center" valign="center">
-<img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/InShot_20221111_183124841.jpg" height="300" width="225"><br> Gonu.Reshma Reddy - Developer <br>(<a href="mailto:[nr66642n@pace.edu](mailto:nr66642n@pace.edu)">rg95745n@pace.edu</a>)</td>
-  </tr>
-
-</tbody>
+    <tr>
+      <td align="center" valign="center">
+        <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg" height="300" width="225"><br>
+        Hanith Atluri - Tester <br>
+        (<a href="mailto:(Ha71689n@pace.edu)">Ha71689n@pace.edu</a>)
+      </td>
+      <td align="center" valign="center">
+        <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/IMG_20230211_183513_541.jpg" height="300" width="225"><br>
+        Alekhya Boddu - Facilitator<br>
+        (<a href="mailto:[mn64635n@pace.edu](mailto:mn64635n@pace.edu)">ab81963n@pace.edu</a>)
+      </td>
+      <td align="center" valign="center">
+        <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/venkatesh_group_04.jpeg" height="300" width="225"><br>
+        Venkatesh Kaniganti  - Quality Analyst<br>
+        (<a href="mailto:[hk97281n@pace.edu](mailto:hk97281n@pace.edu)">vk91272n@pace.edu</a>)
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="center">
+        <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/anusha.jpeg" height="300" width="225"><br>
+        Anusha Nunna - Developer<br>
+        (<a href="mailto:[it49412n@pace.edu](mailto:it49412n@pace.edu)">an21822n@pace.edu</a>)
+      </td>
+      <td align="center" valign="center">
+        <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/vamsi.jpeg" height="300" width="225"><br>
+        Vamshi Krishna Aavula - Product Manager <br>
+        (<a href="mailto:[nr66642n@pace.edu](mailto:nr66642n@pace.edu)">va40414n@pace.edu</a>)
+      </td>
+      <td align="center" valign="center">
+        <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/InShot_20221111_183124841.jpg" height="300" width="225"><br>
+        Gonu Reshma Reddy - Developer <br>
+        (<a href="mailto:[nr66642n@pace.edu](mailto:nr66642n@pace.edu)">rg95745n@pace.edu</a>)
+      </td>
+    </tr>
+  </tbody>
 </table>
 
-
-***
-
-
-
-
-
-
-
-
- 
-
-  
-
-
-
-
-
-
-
-
-
+---
 
 ### Languages and Tools
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/Python.png" width="100" height="100"/><img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/gitihub.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/html.png" width="300" height="200"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/slack_group_04.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/visual%20studio_group_04.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/ChatGPT_logo.svg.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/android%20studio.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/figma.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/github.png" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/google%20colob.png" width="100" height="100"/><img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/jupter.png" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/keras.jpeg" width="200" height="120"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/open%20cv.png" width="100" height="120"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/post%20man.jpeg" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/jira.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/kaggle%202.jpeg" width="150" height="100"/> 
 
 ### Project Demo
-* [To view Working of MVP ](https://youtu.be/wUHowpfNAt0)|[To download the video(MVP)](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1828719076.mp4)
+* [To view the working MVP](https://youtu.be/wUHowpfNAt0) | [To download the video (MVP)](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1828719076.mp4)
 
-* [To view Deployment of MVP](https://youtu.be/g2etSazTT9E)|[To download the video](https://github.com/htmw/2023S-Team4/blob/main/documents/04.mov)
-
-
-
+* [To view Deployment of MVP](https://youtu.be/g2etSazTT9E) | [To download the video](https://github.com/htmw/2023S-Team4/blob/main/documents/04.mov)
 
 ### Application manual
 
-* [API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) |  [API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
+* [API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) | [API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
 
- * [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) | [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
+* [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) | [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
 
- * [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) |  [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
+* [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) | [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
 
-* [View Technical Paper as PDF ](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE.pdf) | 
- [Download Technical Paper as Word Document](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE-word.docx)
-
-
-
-
-
-
+* [View Technical Paper as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE-word.docx)
 
 ## CS691 - spring 2023 Deliverables
 
-
 ### Presentations (Sprint Reviews)
+
 **SPRINT_01**
-<blockquote> <p>JAN 26TH, 2022 - FEB 15TH, 2023</p> </blockquote>
- 
-*  [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/ppt_sprint_1/Group_4.pptx)
-*  [Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U)
+<blockquote>
+  <p>JAN 26TH, 2022 - FEB 15TH, 2023</p>
+</blockquote>
+
+* [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/ppt_sprint_1/Group_4.pptx)
+* [Watch Deliverable 1 Presentation Video](https://youtu.be/5et-h6jmN7U)
 
 **SPRINT_02**
-<blockquote> <p>FEB 26TH, 2022 - MARCH 8TH, 2023</p> </blockquote>
+<blockquote>
+  <p>FEB 26TH, 2022 - MARCH 8TH, 2023</p>
+</blockquote>
 
- 1. > [MVP Prototype on Figma](https://www.figma.com/file/ECXXukMYb0jQHfN8khCQMW/Untitled?node-id=7%3A1008&t=u8GEOIu0sF19wiC9-1) (NOTE:- use top most play option to run the prototype)| [To Download MVP prototype](https://github.com/htmw/2023S-Team4/blob/main/mvp.fig)
-1. > [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/Presentation_02.pdf) | 
- [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/Presentation_02.pptx)
-1. > [View Deliverable 2 Presentation Video ](https://youtu.be/DhzwIfeCgFA) | 
- [Download Deliverable 2 Presentation MP4 ](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1533305845%20(1)%20(1).mp4)
-1. > [View Source code](https://github.com/htmw/2023S-Team4/blob/main/team4.zip) | 
- [To view Working of code](https://youtu.be/Qy0DHKvbHVs)|[To download the video](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1832561650.mp4)
+1. [MVP Prototype on Figma](https://www.figma.com/file/ECXXukMYb0jQHfN8khCQMW/Untitled?node-id=7%3A1008&t=u8GEOIu0sF19wiC9-1) (NOTE: use the top-most play option to run the prototype) | [To Download MVP prototype](https://github.com/htmw/2023S-Team4/blob/main/mvp.fig)
+2. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/Presentation_02.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/Presentation_02.pptx)
+3. [View Deliverable 2 Presentation Video](https://youtu.be/DhzwIfeCgFA) | [Download Deliverable 2 Presentation MP4](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1533305845%20(1)%20(1).mp4)
+4. [View Source code](https://github.com/htmw/2023S-Team4/blob/main/team4.zip) | [To view the working code](https://youtu.be/Qy0DHKvbHVs) | [To download the video](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1832561650.mp4)
 
 **SPRINT_03**
-<blockquote> <p>MARCH 8TH, 2023 - APRIL 12TH, 2023</p> </blockquote>
+<blockquote>
+  <p>MARCH 8TH, 2023 - APRIL 12TH, 2023</p>
+</blockquote>
 
-1. > [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/Team%204%20-%20MissionPossible%20Deliverable%203%20final%20.pdf) | 
- [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/Team%204%20-%20MissionPossible%20Deliverable%203%20.pptx)
-1. > [View Deliverable 3 Presentation Video ](https://youtu.be/Gsbg57vGhNo) | 
- [Download Deliverable 3 Presentation MP4 ](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1208249633%20(1).mp4)
-1. > [View Technical Paper as PDF ](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE.pdf) | 
- [Download Technical Paper as Word Document](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE-word.docx)
-1. > [View Source code]() | 
- [To view Working of code](https://youtu.be/wUHowpfNAt0)|[To download the video](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1828719076.mp4)
+1. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/Team%204%20-%20MissionPossible%20Deliverable%203%20final%20.pdf) | [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/Team%204%20-%20MissionPossible%20Deliverable%203%20.pptx)
+2. [View Deliverable 3 Presentation Video](https://youtu.be/Gsbg57vGhNo) | [Download Deliverable 3 Presentation MP4](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1208249633%20(1).mp4)
+3. [View Technical Paper as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE-word.docx)
+4. [View Source code]() | [To view the working code](https://youtu.be/wUHowpfNAt0) | [To download the video](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1828719076.mp4)
 
 **SPRINT_04**
-<blockquote> <p>APRIL 12TH, 2023 - MAY 03RD, 2023</p> </blockquote>
+<blockquote>
+  <p>APRIL 12TH, 2023 - MAY 03RD, 2023</p>
+</blockquote>
 
-1. > [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/TEAM_04%20pdf.pdf) | 
- [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/TEAM_04-compressed.pptx)
-1. > [View Deliverable 4 Presentation Video ](https://youtu.be/UVWQXPitr08) | 
- [Download Deliverable 4 Presentation MP4 ](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1622851872%20(1)%20(1).mp4)
-1. > [Source code](https://github.com/htmw/2023S-Team4/tree/main/hanith%20covid) | 
- [To view Working of code](https://youtu.be/g2etSazTT9E)|[To download the video](https://github.com/htmw/2023S-Team4/blob/main/documents/04.mov)
-1. > [API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) | 
- [API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
-1. > [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) | 
- [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
+1. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/TEAM_04%20pdf.pdf) | [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/TEAM_04-compressed.pptx)
+2. [View Deliverable 4 Presentation Video](https://youtu.be/UVWQXPitr08) | [Download Deliverable 4 Presentation MP4](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1622851872%20(1)%20(1).mp4)
+3. [Source code](https://github.com/htmw/2023S-Team4/tree/main/hanith%20covid) | [To view the working code](https://youtu.be/g2etSazTT9E) | [To download the video](https://github.com/htmw/2023S-Team4/blob/main/documents/04.mov)
+4. [API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) | [API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
+5. [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) | [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
 
-### Sprint  Completed Tasks
+### Sprint Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
-1. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint02-04.pdf)
-1. [Sprint 3 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint%203.jpeg)
-1. [Sprint 4 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/complted%20taks.pdf)
+2. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint02-04.pdf)
+3. [Sprint 3 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint%203.jpeg)
+4. [Sprint 4 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/complted%20taks.pdf)
+
 ### Retrospectives
 
 1. [Sprint 1 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/retrospective%20sprint-01.pdf)
-1. [Sprint 2 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/retropective_02.pdf)
-1. [Sprint 3 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/documents/retrospective%203.pptx)
-1. [Sprint 4 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/reprospective%204.pdf)
+2. [Sprint 2 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/retropective_02.pdf)
+3. [Sprint 3 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/documents/retrospective%203.pptx)
+4. [Sprint 4 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/reprospective%204.pdf)
+
 # Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf) | [Team Working Agreement as word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
-
+[Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf) | [Team Working Agreement as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
 
 ## ADDITIONAL PROJECT ARTIFACTS
 
 ### PRODUCT PERSONAS
 
 1. [PERSONAS_1](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_01.pdf)
-1. [PERSONAS_2](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_02.pdf)
-1. [PERSONAS_3](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas-03.pdf)
-1. [PERSONAS_4](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_04.pdf)
-1. [PERSONAS_5](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_05.pdf)
-
-
-##
+2. [PERSONAS_2](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_02.pdf)
+3. [PERSONAS_3](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas-03.pdf)
+4. [PERSONAS_4](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_04.pdf)
+5. [PERSONAS_5](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_05.pdf)
 
 ## Architecture Diagram
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/conceptual%20ad.pdf)</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Algorithm(team04).pdf">Algorithm diagram </a> |<a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/flow%20chart%20diagram.pdf"> Flow chart </a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Sequence%20diagram.pdf"> Sequence diagram </a> | <a
-href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/CNN.pdf">CNN-Model</a> |<a
-href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/app%20screenshot.pdf">APP Screenshots</a> | <a
-href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/system%20architecture.pdf">System architecture </a> | <a
-href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Algorithm.pdf"> Algorithm </a> | <a
-href="https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/statistics.pdf"> Model Statistics </a>
-
-
+[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/conceptual%20ad.pdf) | [Algorithm diagram](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Algorithm(team04).pdf) | [Flow chart](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/flow%20chart%20diagram.pdf) | [Sequence diagram](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Sequence%20diagram.pdf) | [CNN-Model](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/CNN.pdf) | [APP Screenshots](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/app%20screenshot.pdf) | [System architecture](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/system%20architecture.pdf) | [Algorithm](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/Algorithm.pdf) | [Model Statistics](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/statistics.pdf)
 
 ## User Stories & Acceptance Criteria
 
-
-<a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/user%20stories%20(1).xlsx">Download User Stories & Acceptance Criteria as Excel Workbook</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/User%20stories_(team%2004).pdf">View User Stories & Acceptance Criteria as PDF</a>
-
+[Download User Stories & Acceptance Criteria as Excel Workbook](https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/user%20stories%20(1).xlsx) | [View User Stories & Acceptance Criteria as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/Userstories/User%20stories_(team%2004).pdf)
 
 ## Test cases
 
-
-<a id="user-content-raw-url" href="https://github.com/htmw/2023S-Team4/blob/main/documents/Test%20cases.pdf"> View Test Cases As PDF</a> | <a href="https://github.com/htmw/2023S-Team4/blob/main/documents/testcases.xlsx">Download Test Cases As Excel</a>
-
-
-
-***
-
+[View Test Cases As PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/Test%20cases.pdf) | [Download Test Cases As Excel](https://github.com/htmw/2023S-Team4/blob/main/documents/testcases.xlsx)
