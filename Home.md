@@ -1,4 +1,4 @@
-# Mission: Possible**
+# Mission: Possible
 
 <p align="center">
   <img width="350" height="350" src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/LOGO.jpeg">
