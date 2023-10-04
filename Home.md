@@ -1,4 +1,4 @@
-# Mission: Possible
+# Mission: Possible**
 
 <p align="center">
   <img width="350" height="350" src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/LOGO.jpeg">
@@ -57,7 +57,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 ### Languages and Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/Python.png" width="100" height="100"/><img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/gitihub.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/html.png" width="300" height="200"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/slack_group_04.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/visual%20studio_group_04.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/ChatGPT_logo.svg.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/android%20studio.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/figma.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/github.png" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/google%20colob.png" width="100" height="100"/><img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/jupter.png" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/keras.jpeg" width="200" height="120"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/open%20cv.png" width="100" height="120"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/post%20man.jpeg" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/jira.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/kaggle%202.jpeg" width="150" height="100"/> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/Python.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/gitihub.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/html.png" width="300" height="200"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/slack_group_04.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/visual%20studio_group_04.png" width="100" height="100"/>    <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/android%20studio.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/figma.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/github.png" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/google%20colob.png" width="100" height="100"/><img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/jupter.png" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/keras.jpeg" width="200" height="120"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/open%20cv.png" width="100" height="120"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/post%20man.jpeg" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/jira.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/kaggle%202.jpeg" width="150" height="100"/> 
 
 ### Project Demo
 * [To view the working MVP](https://youtu.be/wUHowpfNAt0) | [To download the video (MVP)](https://github.com/htmw/2023S-Team4/blob/main/presentations/video1828719076.mp4)
@@ -134,6 +134,19 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 # Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf) | [Team Working Agreement as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
+
+## CS692 - FALL 2023 Deliverables
+
+### Presentations (Sprint Reviews)
+
+**SPRINT_05**
+<blockquote>
+  <p>SEP 06TH, 2023 - OCT 04TH, 2024</p>
+</blockquote>
+
+* [View Deliverable 5 Presentation Slides as PDF]() | [Download Deliverable 5 Presentation Slides as PowerPoint]()
+* [Watch Deliverable 5 Presentation Video]() | [Download Deliverable 5 Presentation MP4]()
+
 
 ## ADDITIONAL PROJECT ARTIFACTS
 
