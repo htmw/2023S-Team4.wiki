@@ -147,6 +147,14 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 * [View Deliverable 5 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Team_04(sprint05).pdf) | [Download Deliverable 5 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Team_04(sprint05).pptx)
 * [Watch Deliverable 5 Presentation Video](https://www.youtube.com/watch?v=ISlZfLNtpwI) | [Download Deliverable 5 Presentation MP4](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Sprint-05.mp4)
 
+### Sprint Completed Tasks
+
+1. [Sprint 05 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/sprint05/sprint-05%20completed%20tasks.pdf)
+
+### Retrospectives
+
+1. [Sprint 05 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Retrospective05.pdf)
+
 
 ## ADDITIONAL PROJECT ARTIFACTS
 
