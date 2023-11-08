@@ -141,11 +141,21 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 **SPRINT_05**
 <blockquote>
-  <p>SEP 06TH, 2023 - OCT 04TH, 2024</p>
+  <p>SEP 06TH, 2023 - OCT 04TH, 2023</p>
 </blockquote>
 
 * [View Deliverable 5 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Team_04(sprint05).pdf) | [Download Deliverable 5 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Team_04(sprint05).pptx)
 * [Watch Deliverable 5 Presentation Video](https://www.youtube.com/watch?v=ISlZfLNtpwI) | [Download Deliverable 5 Presentation MP4](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Sprint-05.mp4)
+* [View API Documentation](https://github.com/htmw/2023S-Team4/blob/main/sprint05/API%20Documentation.pdf) | [Download API Documentation as word ](https://github.com/htmw/2023S-Team4/blob/main/sprint05/API%20Documentation.docx)
+* [Watch working of code](https://youtu.be/9H3n0s4k0_Q?si=TtzUinaZPaFgDnNh) | [Download Source Code](https://github.com/hanith2646/covid-predictor.git)
+
+**SPRINT_06**
+<blockquote>
+  <p>OCT 05TH, 2023 - NOV 08TH, 2023</p>
+</blockquote>
+
+* [View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Team_04(sprint05).pdf) | [Download Deliverable 5 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Team_04(sprint05).pptx)
+* [Watch Deliverable 6 Presentation Video](https://www.youtube.com/watch?v=ISlZfLNtpwI) | [Download Deliverable 5 Presentation MP4](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Sprint-05.mp4)
 * [View API Documentation](https://github.com/htmw/2023S-Team4/blob/main/sprint05/API%20Documentation.pdf) | [Download API Documentation as word ](https://github.com/htmw/2023S-Team4/blob/main/sprint05/API%20Documentation.docx)
 * [Watch working of code](https://youtu.be/9H3n0s4k0_Q?si=TtzUinaZPaFgDnNh) | [Download Source Code](https://github.com/hanith2646/covid-predictor.git)
 
