@@ -154,19 +154,22 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
   <p>OCT 05TH, 2023 - NOV 08TH, 2023</p>
 </blockquote>
 
-* [View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Team_04(sprint05).pdf) | [Download Deliverable 5 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Team_04(sprint05).pptx)
+* [View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/Sprint-06.pdf) | [Download Deliverable 5 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/Sprint-06.pptx)
 * [Watch Deliverable 6 Presentation Video](https://www.youtube.com/watch?v=ISlZfLNtpwI) | [Download Deliverable 5 Presentation MP4](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Sprint-05.mp4)
-* [View API Documentation](https://github.com/htmw/2023S-Team4/blob/main/sprint05/API%20Documentation.pdf) | [Download API Documentation as word ](https://github.com/htmw/2023S-Team4/blob/main/sprint05/API%20Documentation.docx)
+* [View API Documentation](https://github.com/htmw/2023S-Team4/blob/main/api/API%20%20sprint-06.pdf) | [Download API Documentation as word ](https://github.com/htmw/2023S-Team4/blob/main/api/API%20DOC%20sprint-06.docx)
 * [Watch working of code](https://youtu.be/57slxVEZxA8?si=o44WoEqQIFg6Hozp) | [Download Source Code](https://github.com/hanith2646/covid-predictor.git)
 
 
 ### Sprint Completed Tasks
 
 1. [Sprint 05 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/sprint05/sprint-05%20completed%20tasks.pdf)
+1. [Sprint 06 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/retrospective/completed-06.pdf)
 
 ### Retrospectives
 
 1. [Sprint 05 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Retrospective05.pdf)
+1. [Sprint 06 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/restrospective-06.pdf)
+
 
 
 ## ADDITIONAL PROJECT ARTIFACTS
