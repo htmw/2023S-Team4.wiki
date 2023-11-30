@@ -19,12 +19,12 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
     <tr>
       <td align="center" valign="center">
         <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/hanith%20atluri.jpeg" height="300" width="225"><br>
-        Hanith Atluri - Tester <br>
+        Hanith Atluri - Developer <br>
         (<a href="mailto:(Ha71689n@pace.edu)">Ha71689n@pace.edu</a>)
       </td>
       <td align="center" valign="center">
         <img src="https://github.com/htmw/2023S-Team4/blob/main/team%20members_group_4/IMG_20230211_183513_541.jpg" height="300" width="225"><br>
-        Alekhya Boddu - Facilitator<br>
+        Alekhya Boddu - Tester<br>
         (<a href="mailto:[mn64635n@pace.edu](mailto:mn64635n@pace.edu)">ab81963n@pace.edu</a>)
       </td>
       <td align="center" valign="center">
