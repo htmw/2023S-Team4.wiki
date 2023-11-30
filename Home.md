@@ -72,7 +72,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
 
 * [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual.pdf) | [Deployment manual as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/deployment%20manual%20word.docx)
 
-* [View Technical Paper as PDF](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-Team4/blob/main/documents/LET%20IT%20FREE-word.docx)
+* [View Technical Paper as PDF](https://github.com/htmw/2023S-Team4/blob/main/sprint06/techinal%20paper%20final.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-Team4/blob/main/sprint06/techinal%20paper%20final.docx)
 
 ## CS691 - spring 2023 Deliverables
 
