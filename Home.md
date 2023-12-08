@@ -9,8 +9,10 @@
 # SARS COVID-19 Detection through AI - Pace University Capstone Project
 
 ## Project Description
+[Project Description as PDF](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/project%20description.pdf) | [Project Description as Word](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/Project%20Description.docx)
 
-Identifying Coronavirus early may assist in conceiving a fitting treatment with arranging and illness control choices. In this review, we show how machine learning from profound learning models can be utilized to perform Coronavirus discovery utilizing pictures from three most commonly utilized clinical imaging modes X-Ray, Ultrasound, and CT scan. The aim is to provide over-focused clinical experts a second set of eyes through wise profound learning picture classification models.
+
+Detecting the Coronavirus at an early stage may be of assistance in formulating an appropriate treatment plan and making decisions on the management of the disease. X-rays, ultrasounds, and computed tomography scans are the three clinical imaging modalities that are employed the most often. In this paper, we demonstrate how machine learning from machine learning models may be applied to do Coronavirus detection using images from these three modalities. The purpose of this endeavor is to provide healthcare professionals who are too concentrated a second pair of eyes by means of intelligent and deep learning image categorization models.
 
 ## TEAM MEMBERS
 
