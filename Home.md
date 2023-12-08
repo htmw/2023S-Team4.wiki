@@ -11,6 +11,7 @@
 ## Project Description
 [Project Description as PDF](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/project%20description.pdf) | [Project Description as Word](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/Project%20Description.docx)
 
+## **Project Overview**
 
 Detecting the Coronavirus at an early stage may be of assistance in formulating an appropriate treatment plan and making decisions on the management of the disease. X-rays, ultrasounds, and computed tomography scans are the three clinical imaging modalities that are employed the most often. In this paper, we demonstrate how machine learning from machine learning models may be applied to do Coronavirus detection using images from these three modalities. The purpose of this endeavor is to provide healthcare professionals who are too concentrated a second pair of eyes by means of intelligent and deep learning image categorization models.
 
@@ -21,6 +22,9 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 *  **Streamlined Doctor's Appointment Booking:** A user-friendly system enables seamless online scheduling of doctor appointments, reducing the reliance on face-to-face interactions and ensuring a convenient screening experience.
 *  **Minimal Contact Chat Bot:** The application prioritizes minimal interaction between the chat bot and users, focusing on delivering essential disease-related notifications and information with efficiency.
 *  **Secure Information Sharing:** A connected personal information form integrated with Firebase allows users to securely share primary information with medical professionals, enhancing communication and facilitating personalized healthcare services.
+
+***
+
 
 ## TEAM MEMBERS
 
