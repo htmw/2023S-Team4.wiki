@@ -14,6 +14,14 @@
 
 Detecting the Coronavirus at an early stage may be of assistance in formulating an appropriate treatment plan and making decisions on the management of the disease. X-rays, ultrasounds, and computed tomography scans are the three clinical imaging modalities that are employed the most often. In this paper, we demonstrate how machine learning from machine learning models may be applied to do Coronavirus detection using images from these three modalities. The purpose of this endeavor is to provide healthcare professionals who are too concentrated a second pair of eyes by means of intelligent and deep learning image categorization models.
 
+**Key Features:**
+* **Efficient Diagnostic Predictions:** The application employs advanced algorithms for the reliable prediction of COVID-19 using X-ray or CT scans, ensuring accuracy in diagnostic outcomes.
+*  **User-Friendly Self-Evaluation:** Users can easily conduct self-assessment for symptom screening, promoting quick identification and awareness of potential health issues.
+*  **Real-Time Pandemic Updates:** The platform provides instant updates on key pandemic metrics, including the number of fatalities, recovered cases, new cases, and other relevant incidents in specific geographic areas.
+*  **Streamlined Doctor's Appointment Booking:** A user-friendly system enables seamless online scheduling of doctor appointments, reducing the reliance on face-to-face interactions and ensuring a convenient screening experience.
+*  **Minimal Contact Chat Bot:** The application prioritizes minimal interaction between the chat bot and users, focusing on delivering essential disease-related notifications and information with efficiency.
+*  **Secure Information Sharing:** A connected personal information form integrated with Firebase allows users to securely share primary information with medical professionals, enhancing communication and facilitating personalized healthcare services.
+
 ## TEAM MEMBERS
 
 <table align="center" role="table">
