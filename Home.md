@@ -117,7 +117,7 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 
 **SPRINT_03**
 <blockquote>
-  <p>MARCH 8TH, 2023 - APRIL 12TH, 2023</p>
+  <p>MARCH 9TH, 2023 - APRIL 12TH, 2023</p>
 </blockquote>
 
 1. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/Team%204%20-%20MissionPossible%20Deliverable%203%20final%20.pdf) | [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/Team%204%20-%20MissionPossible%20Deliverable%203%20.pptx)
@@ -127,7 +127,7 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 
 **SPRINT_04**
 <blockquote>
-  <p>APRIL 12TH, 2023 - MAY 03RD, 2023</p>
+  <p>APRIL 13TH, 2023 - MAY 03RD, 2023</p>
 </blockquote>
 
 1. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/TEAM_04%20pdf.pdf) | [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/TEAM_04-compressed.pptx)
