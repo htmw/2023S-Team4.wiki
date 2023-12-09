@@ -77,7 +77,7 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 * [Watch Let it free Application Demo](https://youtu.be/IX_UCp1nbjU?si=YpdlwAhtAizUhZek) | [Download the Demo as mp4](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/video1324170745.mp4)
 
 ### Machine learning model
-*[Model In google colob](https://colab.research.google.com/drive/1F7MOEHBMbMyOfMoW-bXDe9JX_Pk0QHOK) | [Download the Code ](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/hanith_covid.py)
+* [Model In Google Colab](https://colab.research.google.com/drive/1F7MOEHBMbMyOfMoW-bXDe9JX_Pk0QHOK) | [Download the Code ](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/hanith_covid.py)
 
 
 ### Application manual
