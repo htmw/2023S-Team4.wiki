@@ -107,7 +107,7 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 
 **SPRINT_02**
 <blockquote>
-  <p>FEB 26TH, 2022 - MARCH 8TH, 2023</p>
+  <p>FEB 16TH, 2022 - MARCH 8TH, 2023</p>
 </blockquote>
 
 1. [MVP Prototype on Figma](https://www.figma.com/file/ECXXukMYb0jQHfN8khCQMW/Untitled?node-id=7%3A1008&t=u8GEOIu0sF19wiC9-1) (NOTE: use the top-most play option to run the prototype) | [To Download MVP prototype](https://github.com/htmw/2023S-Team4/blob/main/mvp.fig)
