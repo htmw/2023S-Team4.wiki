@@ -79,7 +79,7 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 
 ### Application manual
 
-* [API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) | [API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
+* [API Document in rapid API](https://rapidapi.com/api-sports/api/covid-193/details) |[API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) | [API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
 
 **Deployment manual**
 
