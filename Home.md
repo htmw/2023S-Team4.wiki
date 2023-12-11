@@ -212,9 +212,9 @@ As a popular framework for developing  apps, React forms the basis of the LET I
 
 ### PRODUCT PERSONAS
 
-1. [PERSONAS_1](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_01.pdf)
-2. [PERSONAS_2](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_02.pdf)
-3. [PERSONAS_3](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas-03.pdf)
+1. [PERSONAS_1](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/persona-01.pdf)
+2. [PERSONAS_2](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/persona-02.pdf)
+3. [PERSONAS_3](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/persona-03.pdf)
 4. [PERSONAS_4](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_04.pdf)
 5. [PERSONAS_5](https://github.com/htmw/2023S-Team4/blob/main/documents/personas(team04)/personas_05.pdf)
 
