@@ -77,6 +77,9 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 
 As a popular framework for developing  apps, React forms the basis of the LET IT FREE web application's front-end designing process. These elements make up the front-end design:
 
+
+
+
  * **The Interface for the User:** With simple, straightforward structures and palettes of colors, the dashboard has been constructed to be easy to understand and utilize.
 *  **Header for navigation:** The application's functions are all neatly organized in the navigation header, which has dynamic menus with descriptive labels.
 *  **Information Forms and Django Input Fields:** There are obvious directions and warning warnings across the registration forms as well as input sections, making them very user-friendly. Buttons, links, and other interactive features are all thoughtfully crafted to provide a fluid and dynamic experience for the user.
