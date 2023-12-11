@@ -69,6 +69,13 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 
 ---
 
+## Project Design
+
+## Overview of Architecture
+
+### User Experience Design
+
+
 ### Languages and Tools
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/Python.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/gitihub.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/html.png" width="300" height="200"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/slack_group_04.png" width="100" height="100"/>  <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/visual%20studio_group_04.png" width="100" height="100"/>    <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/android%20studio.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/figma.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/github.png" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/google%20colob.png" width="100" height="100"/><img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/jupter.png" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/keras.jpeg" width="200" height="120"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/open%20cv.png" width="100" height="120"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/post%20man.jpeg" width="150" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/jira.png" width="100" height="100"/> <img src="https://github.com/htmw/2023S-Team4/blob/main/documents/tools/kaggle%202.jpeg" width="150" height="100"/> 
