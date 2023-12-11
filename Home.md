@@ -220,7 +220,7 @@ As a popular framework for developing  apps, React forms the basis of the LET I
 
 ## Architecture Diagram
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/Conceptual%20Architecture%20Diagram%20%20.pdf) | [Dataflow Diagram](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/Dataflow%20diagram.pdf) | [Squence diagram](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/Sequence%20Diagram%20%20.pdf) | [System Architecture](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/System%20Architecture%20%20.pdf) | [User's use case diagram](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/User's%20use%20case%20diagram.pdf) | [APP Screenshots](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/app%20screenshot.pdf)| [Model Statistics](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/statistics.pdf)
+[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/Conceptual%20Architecture%20Diagram%20%20.pdf) | [Dataflow Diagram](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/Dataflow%20diagram.pdf) | [Squence diagram](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/Sequence%20Diagram%20%20.pdf) | [System Architecture](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/System%20Architecture%20%20.pdf) | [User's use case diagram](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/User's%20use%20case%20diagram.pdf) | [APP Screenshots](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/app.pdf)| [Model Statistics](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/statistics.pdf)
 
 ## User Stories & Acceptance Criteria
 
