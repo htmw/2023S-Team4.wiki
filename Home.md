@@ -154,10 +154,10 @@ As a popular framework for developing  apps, React forms the basis of the LET I
 
 ### Sprint Completed Tasks
 
-1. [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
-2. [Sprint 2 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint02-04.pdf)
-3. [Sprint 3 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint%203.jpeg)
-4. [Sprint 4 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/complted%20taks.pdf)
+1. [Sprint 1 Burndown chart and Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/SPRINT_1.pdf)
+2. [Sprint 2 Burndown chart and Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint02-04.pdf)
+3. [Sprint 3 Burndown chart and Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/sprint%203.jpeg)
+4. [Sprint 4 Burndown chart and Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/documents/diagrams/complted%20taks.pdf)
 
 ### Retrospectives
 
@@ -195,16 +195,29 @@ As a popular framework for developing  apps, React forms the basis of the LET I
 * [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/sprint06/DEPLOYMENT%20MANUAL.pdf) | [Deployment manual as word](https://github.com/htmw/2023S-Team4/blob/main/sprint06/DEPLOYMENT%20MANUAL.docx)
 * [Watch working of code](https://youtu.be/57slxVEZxA8?si=o44WoEqQIFg6Hozp) | [Download Source Code](https://github.com/hanith2646/covidP2)
 
+**SPRINT_07**
+<blockquote>
+  <p>NOV 09TH, 2023 - DEC 14TH, 2023</p>
+</blockquote>
+
+* [View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/main/presentations/Sprint-06.pdf) | [Download Deliverable 6 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/main/presentations/Sprint-06.pptx)
+* [Watch Deliverable 6 Presentation Video](https://youtu.be/BKmVsuADDxQ?si=ufGAF8X3fgh3Aw8f) | [Download Deliverable 6 Presentation MP4](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Sprint-05.mp4)
+* [View API Documentation](https://github.com/htmw/2023S-Team4/blob/main/api/API%20%20sprint-06.pdf) | [Download API Documentation as word ](https://github.com/htmw/2023S-Team4/blob/main/api/API%20DOC%20sprint-06.docx)
+* [Deployment manual](https://github.com/htmw/2023S-Team4/blob/main/sprint06/DEPLOYMENT%20MANUAL.pdf) | [Deployment manual as word](https://github.com/htmw/2023S-Team4/blob/main/sprint06/DEPLOYMENT%20MANUAL.docx)
+* [Watch working of code](https://youtu.be/57slxVEZxA8?si=o44WoEqQIFg6Hozp) | [Download Source Code](https://github.com/hanith2646/covidP2)
+
 
 ### Sprint Completed Tasks
 
-1. [Sprint 05 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/sprint05/sprint-05%20completed%20tasks.pdf)
-1. [Sprint 06 Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/retrospective/completed-06.pdf)
+1. [Sprint 05 Burndown chart and  Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/sprint05/sprint-05%20completed%20tasks.pdf)
+1. [Sprint 06 Burndown chart and  Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/retrospective/completed-06.pdf)
+1. [Sprint 07 Burndown chart and  Completed Tasks](https://github.com/htmw/2023S-Team4/blob/main/retrospective/completed-06.pdf)
 
 ### Retrospectives
 
 1. [Sprint 05 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Retrospective05.pdf)
 1. [Sprint 06 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/restrospective-06.pdf)
+1. [Sprint 07 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/restrospective-06.pdf)
 
 
 
