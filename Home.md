@@ -168,7 +168,7 @@ As a popular framework for developing  apps, React forms the basis of the LET I
 
 # Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/Team%20Agreement_group4.pdf) | [Team Working Agreement as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
+[Team Working Agreement as PDF](https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/Team%20Agreement.pdf) | [Team Working Agreement as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/team%20agreement/Team%20Agreement_group4%20sars.docx)
 
 ## CS692 - FALL 2023 Deliverables
 
