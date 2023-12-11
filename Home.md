@@ -77,6 +77,8 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 
 As a popular framework for developing  apps, React forms the basis of the LET IT FREE web application's front-end designing process. These elements make up the front-end design:
 
+<img src="https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/app.pdf" alt="">
+
 
 
 
