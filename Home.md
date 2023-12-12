@@ -95,6 +95,25 @@ Django promotes quick development and clean, pragmatic design as a high-level Py
 * **View:** Handles the presentation logic, responsible for rendering data to the user.
 * **Controller:** Manages the communication between the Model and the View.
 
+**X-ray detection using CNN:**
+
+Convolutional neural networks (CNNs) are able to automatically learn and extract hierarchical characteristics from input pictures by using convolutional and pooling procedures, non-linear activation functions, and fully connected layers. The fact that they are able to effectively record spatial hierarchies makes them especially useful for visual tasks such as picture identification and analysis.
+
+**CNN's description of how x-ray detection and prediction function:**
+
+Convolutional Neural Networks, often known as CNNs, are a form of deep learning algorithm that was developed specifically for the purpose of processing and evaluating visual input. Image identification, object detection, and classification are only some of the kinds of tasks that have shown them to be quite successful.
+
+
+<img src="https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/Untitled-2023-12-10-1920.png" title="Algo-CNN" alt="AWS" width="1200" height="300"/>
+
+
+* **Convolutional Layers:** Convolutional neural networks (CNNs) automatically and adaptively build feature hierarchies from input pictures using convolutional layers.For more complicated structures, edges, and textures to be detected, convolutional techniques slide tiny filters (kernels) across the input picture.
+* **Pooling Layers:** To control overfitting, increase computational complexity, and decrease spatial dimensions, pooling layers are often utilized after convolutional layers have been utilized.Both average and max pooling are popular pooling methods that keep the most important data from the convolutional layering.
+* **Activation Functions:** Following the convolution and pooling layers, non-linear activation functions like Rectified Linear Unit (ReLU) are used to make the network more capable of learning complicated correlations in the input.
+* **Flattening:** A fully connected neural network is given the vectorized output of poolsing and convolutional layers.
+* **Fully Connected Layers:** For prediction, fully connected layers take the flattened feature vector and merge it with the learnt features.Typically, these layers are the last component of a convolutional neural network (CNN) design, and they provide an output layer with neurons that match the number of classes needed for a given classification job.
+* **Training and Backpropagation:** Convolutional neural networks (CNNs) are trained using inputs from labelled datasets. The model learns to avoid making predictions that are too far off from the real labels as much as possible during training by using backpropagation.Optimization methods fine-tune the model's parameters, such as weights and biases, to maximize accuracy, as measured by the loss function.
+
 
 ### Languages and Tools
 
