@@ -119,7 +119,7 @@ Convolutional Neural Networks, often known as CNNs, are a form of deep learning 
 
 When it comes to developing web applications in Python, few choices are as powerful and well-liked as Django. When working with the Django framework, keep in mind the following:
 
-<img src="https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/Conceptual%20Architecture%20Diagram%20%20.jpg" title="" alt="AWS" width="600" height="600"/>
+<img src="https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/Conceptual%20Architecture%20Diagram%20%20.jpg" title="" alt="AWS" width="800" height="400"/>
 
 * **High-Level Web Framework:** Django is a high-level web framework that follows the "Don't Repeat Yourself" (DRY) and "Convention over Configuration" principles, which promote code reusability and simplicity.
 * **Built-In Admin Interface:** Django provides a built-in, customizable admin interface for managing site content, which is automatically generated based on your data models.
