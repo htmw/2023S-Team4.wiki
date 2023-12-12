@@ -84,7 +84,7 @@ As a popular framework for developing  apps, React forms the basis of the LET I
 *  **Header for navigation:** The application's functions are all neatly organized in the navigation header, which has dynamic menus with descriptive labels.
 *  **Information Forms and Django Input Fields:** There are obvious directions and warning warnings across the registration forms as well as input sections, making them very user-friendly. Buttons, links, and other interactive features are all thoughtfully crafted to provide a fluid and dynamic experience for the user.
 
-**Backend Framework: Django**
+### **Backend Framework: Django**
 
 Django promotes quick development and clean, pragmatic design as a high-level Python web framework. As an example of an MVC (Model-View-Controller) application, it includes:
 
@@ -95,11 +95,11 @@ Django promotes quick development and clean, pragmatic design as a high-level Py
 * **View:** Handles the presentation logic, responsible for rendering data to the user.
 * **Controller:** Manages the communication between the Model and the View.
 
-**X-ray detection using CNN:**
+### **X-ray detection using CNN:**
 
 Convolutional neural networks (CNNs) are able to automatically learn and extract hierarchical characteristics from input pictures by using convolutional and pooling procedures, non-linear activation functions, and fully connected layers. The fact that they are able to effectively record spatial hierarchies makes them especially useful for visual tasks such as picture identification and analysis.
 
-**CNN's description of how x-ray detection and prediction function:**
+### **CNN's description of how x-ray detection and prediction function:**
 
 Convolutional Neural Networks, often known as CNNs, are a form of deep learning algorithm that was developed specifically for the purpose of processing and evaluating visual input. Image identification, object detection, and classification are only some of the kinds of tasks that have shown them to be quite successful.
 
@@ -113,6 +113,25 @@ Convolutional Neural Networks, often known as CNNs, are a form of deep learning 
 * **Flattening:** A fully connected neural network is given the vectorized output of poolsing and convolutional layers.
 * **Fully Connected Layers:** For prediction, fully connected layers take the flattened feature vector and merge it with the learnt features.Typically, these layers are the last component of a convolutional neural network (CNN) design, and they provide an output layer with neurons that match the number of classes needed for a given classification job.
 * **Training and Backpropagation:** Convolutional neural networks (CNNs) are trained using inputs from labelled datasets. The model learns to avoid making predictions that are too far off from the real labels as much as possible during training by using backpropagation.Optimization methods fine-tune the model's parameters, such as weights and biases, to maximize accuracy, as measured by the loss function.
+
+
+### **Conceptual Architecture Diagram:**
+
+When it comes to developing web applications in Python, few choices are as powerful and well-liked as Django. When working with the Django framework, keep in mind the following:
+
+<img src="https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/Conceptual%20Architecture%20Diagram%20%20.jpg" title="" alt="AWS" width="1000" height="800"/>
+
+* **High-Level Web Framework:** Django is a high-level web framework that follows the "Don't Repeat Yourself" (DRY) and "Convention over Configuration" principles, which promote code reusability and simplicity.
+* **Built-In Admin Interface:** Django provides a built-in, customizable admin interface for managing site content, which is automatically generated based on your data models.
+* **Object-Relational Mapping (ORM):** Django's ORM allows you to interact with your database using Python code, abstracting away the need to write raw SQL queries.
+* **MVC Architecture:** Django follows the Model-View-Controller (MVC) architectural pattern, where models define data structures, views handle presentation logic, and controllers (handled by Django's URLs and views) manage the flow between models and views.
+* **Scalability:** Django is designed to scale from small projects to large, high-traffic applications. Its modular and reusable app structure allows for easy scaling.
+* **Versatility:** Django is versatile and can be used for a wide range of web development projects, from content management systems to e-commerce platforms.
+
+
+
+
+
 
 
 ### Languages and Tools
