@@ -89,6 +89,7 @@ As a popular framework for developing  apps, React forms the basis of the LET I
 Django promotes quick development and clean, pragmatic design as a high-level Python web framework. As an example of an MVC (Model-View-Controller) application, it includes:
 
 <img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/SPRINT07/Django%20framework.jpg" width="1000" height="500"/>
+
 * **Model:** Represents the data structure of your application and how it is stored.
 * **View:** Handles the presentation logic, responsible for rendering data to the user.
 * **Controller:** Manages the communication between the Model and the View.
