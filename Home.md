@@ -77,7 +77,8 @@ Detecting the Coronavirus at an early stage may be of assistance in formulating 
 
 As a popular framework for developing  apps, React forms the basis of the LET IT FREE web application's front-end designing process. These elements make up the front-end design:
 
-<img src="https://github.com/htmw/2023S-Team4/blob/main/SPRINT07/app.pdf" alt="">
+<img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/App%20screenshots/Screenshot%202023-12-11%20at%205.08.15%E2%80%AFPM.png" width="300" height="150"/> <img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/App%20screenshots/Screenshot%202023-12-11%20at%205.08.31%E2%80%AFPM.png" width="300" height="150"/><img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/App%20screenshots/Screenshot%202023-12-11%20at%205.08.49%E2%80%AFPM.png" width="300" height="150"/><img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/App%20screenshots/Screenshot%202023-12-11%20at%205.09.02%E2%80%AFPM.png" width="300" height="150"/><img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/App%20screenshots/Screenshot%202023-12-11%20at%205.09.09%E2%80%AFPM.png" width="300" height="150"/><img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/App%20screenshots/Screenshot%202023-12-11%20at%205.09.17%E2%80%AFPM.png" width="300" height="150"/><img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/App%20screenshots/Screenshot%202023-12-11%20at%205.09.25%E2%80%AFPM.png" width="300" height="150"/><img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/App%20screenshots/Screenshot%202023-12-11%20at%205.09.34%E2%80%AFPM.png" width="300" height="150"/>
+
 
 
 
