@@ -265,7 +265,7 @@ When it comes to developing web applications in Python, few choices are as power
 
 1. [Sprint 05 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/sprint05/Retrospective05.pdf)
 1. [Sprint 06 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/restrospective-06.pdf)
-1. [Sprint 07 Retrospective](https://github.com/htmw/2023S-Team4/blob/main/retrospective/restrospective-06.pdf)
+1. [Sprint 07 Retrospective](https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/Burndown%20and%20completed.pdf)
 
 
 
