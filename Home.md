@@ -103,7 +103,7 @@ Convolutional neural networks (CNNs) are able to automatically learn and extract
 Convolutional Neural Networks, often known as CNNs, are a form of deep learning algorithm that was developed specifically for the purpose of processing and evaluating visual input. Image identification, object detection, and classification are only some of the kinds of tasks that have shown them to be quite successful.
 
 
-<img src="https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/Untitled-2023-12-10-1920.png" title="Algo-CNN" alt="AWS" width="1200" height="250"/>
+<img src="https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/Untitled-2023-12-10-1920.png" title="Algo-CNN" alt="AWS" width="1200" height="300"/>
 
 
 * **Convolutional Layers:** Convolutional neural networks (CNNs) automatically and adaptively build feature hierarchies from input pictures using convolutional layers.For more complicated structures, edges, and textures to be detected, convolutional techniques slide tiny filters (kernels) across the input picture.
@@ -146,7 +146,7 @@ When it comes to developing web applications in Python, few choices are as power
 
 ### Application manual
 
-* [API Document in rapid API](https://api-sports.io/documentation/covid-19/v1) |[API Document](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04%20pdf.pdf) | [API Document as Word](https://github.com/htmw/2023S-Team4/blob/main/documents/API%20DOCUMENTATION%20TEAM_04.docx)
+* [API Document in rapid API](https://api-sports.io/documentation/covid-19/v1) |[API Document](https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/API%20DOC%20sprint-07.pdf) | [API Document as Word](https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/API%20DOC%20sprint-07.docx)
 
 **Deployment manual**
 
