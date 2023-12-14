@@ -250,7 +250,7 @@ When it comes to developing web applications in Python, few choices are as power
 
 * [View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/Team04-Sprint7.pdf) | [Download Deliverable 7 Presentation Slides as PowerPoint](https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/Team04-Sprint7.pptx)
 * [Watch Deliverable 7 Presentation Video](https://youtu.be/GQ__QuXT0FQ?si=bEWfuehoqrXUNxEq) | [Download Deliverable 7 Presentation MP4](https://github.com/htmw/2023S-Team4/blob/dataset/dataset/Sprint07.mp4.zip)
-* [View API Documentation](https://github.com/htmw/2023S-Team4/blob/main/api/API%20%20sprint-06.pdf) | [Download API Documentation as word ](https://github.com/htmw/2023S-Team4/blob/main/api/API%20DOC%20sprint-06.docx)
+* [View API Documentation](https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/API%20DOC%20sprint-07.pdf) | [Download API Documentation as word ](https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/API%20DOC%20sprint-07.docx)
 * [Deployment manual](https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/DEPLOYMENT%20MANUAL%20.pdf) | [Deployment manual as word](https://github.com/htmw/2023S-Team4/blob/new-branch-sprint07/DEPLOYMENT%20MANUAL%20.docx)
 * [Watch working of code](https://youtu.be/57slxVEZxA8?si=o44WoEqQIFg6Hozp) | [Download Source Code](https://github.com/htmw/2023S-Team4/tree/new-branch-code)
 
