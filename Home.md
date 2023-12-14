@@ -82,7 +82,7 @@ As a popular framework for developing  apps, React forms the basis of the LET I
 
  * **The Interface for the User:** With simple, straightforward structures and palettes of colors, the dashboard has been constructed to be easy to understand and utilize.
 *  **Header for navigation:** The application's functions are all neatly organized in the navigation header, which has dynamic menus with descriptive labels.
-*  **Information Forms and Django Input Fields:** There are obvious directions and warning warnings across the registration forms as well as input sections, making them very user-friendly. Buttons, links, and other interactive features are all thoughtfully crafted to provide a fluid and dynamic experience for the user.
+*  **Information Forms and Django Input Fields:** There are obvious directions and warnings across the registration forms as well as input sections, making them very user-friendly. Buttons, links, and other interactive features are all thoughtfully crafted to provide a fluid and dynamic experience for the user.
 
 ### **Backend Framework: Django**
 
@@ -90,7 +90,7 @@ Django promotes quick development and clean, pragmatic design as a high-level Py
 
 <img src="https://github.com/htmw/2023S-Team4/blob/new-branch-docu/SPRINT07/Django%20framework.jpg" width="1000" height="500"/>
 
-* **Model:** Represents the data structure of your application and how it is stored.
+* **Model:** Represents the data structure of the application and how it is stored.
 * **View:** Handles the presentation logic, responsible for rendering data to the user.
 * **Controller:** Manages the communication between the Model and the View.
 
